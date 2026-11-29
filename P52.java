@@ -1,6 +1,6 @@
 public class P52 {
     public static void main(String[] args) {
-        int n =9;
+        int n =7;
         int i =2;
         boolean isPrime = true;
         while(i<n){
