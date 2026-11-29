@@ -1,7 +1,7 @@
 public class P52 {
     public static void main(String[] args) {
         int n =7;
-        int i =2;
+        int i =3;
         boolean isPrime = true;
         while(i<n){
             if(n%i==0){
