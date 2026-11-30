@@ -1,6 +1,6 @@
 public class P52 {
     public static void main(String[] args) {
-        int n = 12;
+        int n = 15;
         int i = 2;
 
         boolean isPrime = true;
