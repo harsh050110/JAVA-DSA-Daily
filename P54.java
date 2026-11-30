@@ -6,7 +6,7 @@ public class P54 {
        boolean  isPrime = true;
 
        while(i<n){
-        if(n%i==10){
+        if(n%i==0){
                 isPrime = false;
                 break;
         }
