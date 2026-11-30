@@ -5,10 +5,12 @@ public class P57 {
         int c = 0;
         int count =0;
 
+        System.out.print(a + " " + b + " ");
+
 
         while(count<5){
             c= a+b;
-            System.out.println(c+" ");
+            System.out.print(c+" ");
             a=b;
             b=c;
             count++;
