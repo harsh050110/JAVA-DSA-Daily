@@ -1,12 +1,12 @@
 public class P54 {
     public static void main(String[] args) {
-        int n =11;
+        int n =1;
         int  i =2; 
 
-       boolean  isPrime = true;
+       boolean  isPrime = false;
 
        while(i<n){
-        if(n%i==0){
+        if(n<=1){
                 isPrime = false;
                 break;
         }
