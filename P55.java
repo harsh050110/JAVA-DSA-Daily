@@ -9,7 +9,7 @@ public class P55 {
             i++;
         }
         
-        System.out.println(fact);
+        System.out.println( fact);
     }
     
 }
