@@ -5,7 +5,7 @@ public class P60 {
         
          
         System.out.print(a+ " "+b+" ");
-        while(c<=48){
+        while(a+b<=50){
             c=a+b;
             if(c<=50){
             System.out.print(c+" ");
