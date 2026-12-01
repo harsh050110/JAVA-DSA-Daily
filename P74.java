@@ -13,7 +13,11 @@ public class P74 {
             temp/=10;
         }
         System.out.println("sum: "+ sum);
-        
+        if(sum==num){
+             System.out.println("Strong Number.");
+        }else{
+            System.out.println("Not a Strong Number.");
+        }
     }
     
 }
