@@ -1,6 +1,6 @@
 public class P69 {
     public static void main(String[] args) {
-        int i=10;
+        int i=6;
         int n=1;
         int div=0;
         while(n<i){
@@ -10,7 +10,11 @@ public class P69 {
             }
             n++;
         }
-        System.out.println(div);
+        if(div==i){
+            System.out.println("Perfect Number");
+        }else{
+            System.out.println("Non-Perfect Number");
+        }
     }
     
 }
