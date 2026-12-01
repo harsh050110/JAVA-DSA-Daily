@@ -6,7 +6,7 @@ public class P75 {
         while(temp>0){
             int digit= temp%10;
             int fact =1;
-            for(int i=1; i<digit; i++){
+            for(int i=1; i<=digit; i++){
                 fact=fact*i;
             }
             sum=sum+fact;
