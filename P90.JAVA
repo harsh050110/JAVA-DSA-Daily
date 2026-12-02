@@ -10,10 +10,19 @@ public class P90{
             if(num%2==0){
                 even++;
             }else{
-                odd++;
+                while(num!=0){
+                int digit =num%10;
+                if(digit%2==0){
+                    even++;
+                }else{
+                    odd++;
+                }
+                num/=10;
             }
+            
+        }
             // num/=10;
-            num++;
+            
             
         
         System.out.println("Even number: "+even);
