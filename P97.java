@@ -1,17 +1,17 @@
 public class P97 {
     public static void main(String[] args) {
-        int num = 505050;
-        int target =5;
+        int num = 0;
+        int target =0;
         int count =0;
-        while(num!=0){
-            int digit = num%10;
+        //  while(num!=0){
+        //     int digit = num%10;
             
-            if(digit==target){
+            if(num==0 && target==0){
                 count++;
             }
             
-            num/=10;
-        }
+        //     num/=10;
+        // }
         System.out.println("Occurence: "+ count);
        
     }

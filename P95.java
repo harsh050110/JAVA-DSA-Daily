@@ -9,7 +9,7 @@ public class P95 {
         }if(i<smallest){
             smallest=i;
         }
-        i++;
+        
         System.out.println(smallest);
         System.out.println(largest);
     }
