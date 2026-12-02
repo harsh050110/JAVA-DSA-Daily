@@ -7,7 +7,7 @@ public class P90{
         
             // int digit = num%10;
             
-            if(num%2==0){
+            if(num==0){
                 even++;
             }else{
                 while(num!=0){
