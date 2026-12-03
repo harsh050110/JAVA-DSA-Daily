@@ -1,13 +1,14 @@
 public class P102 {
     public static void main(String[] args) {
-        int num = 1002;
-        int target1=1;
+        int num = 0000;
+        int target1=0;
         int target2=0;
-        int target3=2;
+        int target3=0;
         int count1=0,count2=0,count3=0;
         if(num==0){
-            
+            count3++;
             count2++;
+            count1++;
         }
         while(num!=0){
             int digit = num%10;
