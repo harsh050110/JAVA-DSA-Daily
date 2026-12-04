@@ -5,6 +5,9 @@ public class P108 {
         System.out.println( "Take the inetger?");
         int num=sc.nextInt();
         int count =0;
+        if(num==0){
+            count++;
+        }
         while(num!=0){
             int digit = num%10;
             if(digit%3==0){
