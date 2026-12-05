@@ -7,7 +7,7 @@ public class P113{
         int count =0;
         while(num!=0){
             int digit = num%10;
-            if(digit>3 && digit<8){
+            if(digit>2 && digit<4){
                 count++;
             }
             num/=10;
