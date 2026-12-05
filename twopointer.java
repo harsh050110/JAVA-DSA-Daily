@@ -1,9 +1,9 @@
 import java.util.Arrays;
 
-public class TwoPointer {
+public class twopointer {
 
     public static void main(String[] args) {
-        TwoPointer tp = new TwoPointer();
+        twopointer tp = new twopointer();
 
         int[] arr = {1, 1, 2, 2, 3, 4, 4, 5, 6, 6};
         tp.duplicateRemover(arr);
