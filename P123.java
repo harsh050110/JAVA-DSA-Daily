@@ -1,7 +1,7 @@
 public class P123 {
     public static void main(String[] args) {
-        int[]arr={10,10,8,6};
-        int max=Integer.MIN_VALUE;
+        int[]arr={7,7,7,7};
+        int max=arr[0];
         int Secondmax= Integer.MIN_VALUE;
         for(int i=1; i<arr.length; i++){
             if(arr[i]>max){
