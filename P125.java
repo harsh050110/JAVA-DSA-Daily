@@ -1,6 +1,6 @@
 public class P125 {
     public static void main(String[] args) {
-        int arr[]={Integer.MIN_VALUE,-5};
+        int arr[]={Integer.MIN_VALUE, Integer.MIN_VALUE};
         int max = arr[0];
         int secondMax= Integer.MIN_VALUE;
         boolean foundSecondMax = false;
