@@ -14,5 +14,10 @@ public class P127 {
         sum = sum + (int) cube;
         }
         System.out.println(sum);
+        if(a==sum){
+            System.out.println("Armstrong number");
+        }else{
+            System.out.println("Not armstrong ");
+        }
     }
 }
