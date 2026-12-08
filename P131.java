@@ -14,7 +14,7 @@ public class P131 {
         }
         System.out.println("Sum: "+sum);
         if(sum==original){
-            System.out.println("String number.");
+            System.out.println("Strong number.");
         }else{
             System.out.println("Not a Strong.");
         }
