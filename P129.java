@@ -1,6 +1,6 @@
 public class P129 {
     public static void main(String[] args) {
-        int i =28;
+        int i =6;
         int n=1;
         int div =0;
         while(n<i){
