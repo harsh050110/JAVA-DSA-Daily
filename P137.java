@@ -1,7 +1,7 @@
 public class P137 {
     public static void main(String[] args) {
-        int i=5;
-        int j =5; 
+        int i=7;
+        int j =0; 
         int n =1;
         int gcd =0;
         int lcm =0;
