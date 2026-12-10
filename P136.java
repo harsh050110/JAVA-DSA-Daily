@@ -5,7 +5,7 @@ public class P136 {
 
         while(n!=0){
             int digit = n%10;
-            reverse = reverse*digit+10;
+            reverse = reverse*10+digit;
             n/=10;
         }
         System.out.println("Reverse: "+reverse);
