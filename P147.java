@@ -11,11 +11,12 @@ public class P147 {
 
        
         while(b!=0){
-            gcd = b;
+            int temp = b;
             b =a%b;
-            a =gcd;
+            a =temp;
             
         }
+        gcd =a;
         lcm =(num1*num2)/gcd;
 
         System.out.println("GCD: "+gcd);
