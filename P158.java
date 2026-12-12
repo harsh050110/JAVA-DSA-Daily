@@ -1,6 +1,6 @@
 public class P158 {
     public static void main(String[] args) {
-        int n=9;
+        int n=25;
         int square = 0;
         square = n*n;
         System.out.println(square);
