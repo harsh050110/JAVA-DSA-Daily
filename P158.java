@@ -10,7 +10,7 @@ public class P158 {
             int digit = square%10;
             square/=10;
             System.out.println(digit);
-            sum = digit+digit;
+            sum = sum+digit;
         }
         System.out.println(sum);
 
