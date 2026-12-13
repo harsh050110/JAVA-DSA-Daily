@@ -1,6 +1,6 @@
 public class P169 {
     public static void main(String[] args) {
-        int arr[] ={4,7,4,9,7,4};
+        int arr[] ={7,7,7,7,7};
         boolean[] visited = new boolean[arr.length];
 
         for(int i=0; i<arr.length; i++){
