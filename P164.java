@@ -1,6 +1,6 @@
 public class P164 {
     public static void main(String[] args) {
-        int[] arr ={5,5,5,5};
+        int[] arr ={-10,-5,-20,-5,-15};
         int largest =arr[0];
         int second = Integer.MIN_VALUE;
         boolean foundsecond = false;
