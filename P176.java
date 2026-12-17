@@ -2,7 +2,7 @@ public class P176 {
     public static void main(String[] args) {
         
     
-    int[]arr ={10,17,21,34,50};
+    int[]arr ={1,17,21,34,50};
         int largest = arr[0];
         int secondLargest = Integer.MIN_VALUE;
         boolean foundsecondMin = false;
