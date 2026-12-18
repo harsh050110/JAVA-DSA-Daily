@@ -5,8 +5,8 @@ public class P180 {
         int left =0;
         int right =arr.length-1;
         while(left<right){
-            int temp = arr[left];
-            arr[left]=arr[right];
+            int temp = arr[0];
+            arr[0]=arr[right];
             arr[right]=temp;
 
             left++;
