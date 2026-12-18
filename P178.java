@@ -1,6 +1,6 @@
 public class P178 {
     public static void main(String[] args) {
-        int[] arr = {10, 20, 20, 30};
+        int[] arr = {5, 5, 5, 5};
         int largest = Integer.MIN_VALUE;
         int secondLargest= Integer.MIN_VALUE;
         int thirdLargest = Integer.MIN_VALUE;
@@ -13,7 +13,7 @@ public class P178 {
             }else if(arr[i]>secondLargest && largest !=arr[i]){
                 thirdLargest = secondLargest;
                 secondLargest=arr[i];
-            }else if(arr[i]>thirdLargest && secondLargest!=arr[i]){
+            }else if(arr[i]>thirdLargest && secondLargest!=arr[i]&&largest!=arr[i]){
                 thirdLargest=arr[i];
             }
         }
