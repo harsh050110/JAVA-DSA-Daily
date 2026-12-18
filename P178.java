@@ -1,6 +1,6 @@
 public class P178 {
     public static void main(String[] args) {
-        int[]arr ={10,10,20,30};
+        int[] arr = {10, 20, 20, 30};
         int largest = Integer.MIN_VALUE;
         int secondLargest= Integer.MIN_VALUE;
         int thirdLargest = Integer.MIN_VALUE;
