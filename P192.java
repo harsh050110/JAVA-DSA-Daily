@@ -2,7 +2,7 @@ public class P192 {
     public static void main(String[] args) {
         int [] arr={5,10,15,20,25};
 
-        int k =3;
+        int k =8;
 
         
 
