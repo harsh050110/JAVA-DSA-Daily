@@ -21,9 +21,9 @@ public class P195 {
 
         for(int i=0; i<arr.length-1; i++){
 
-            temp = arr[i];
-            arr[i]=arr[i+1];
-            arr[i+1]=temp;
+            reverse(arr,0,k-1);
+            reverse(arr,k,arr.length-1);
+            reverse(arr,0,arr.length-1);
         }
 
         }
