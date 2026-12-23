@@ -17,7 +17,7 @@ public class P195 {
 
         for(int j = 0; j < k; j++){
 
-            int temp = arr[0];
+            
 
         for(int i=0; i<arr.length-1; i++){
 
