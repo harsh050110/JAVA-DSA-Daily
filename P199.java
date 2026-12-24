@@ -11,9 +11,9 @@ public class P199 {
 
     }
         public static void main(String[]args){
-            int[] arr={10,20,30,40,50,60};
+            int[] arr={10, 5, 14, 20, 25, 30};
 
-            int k=4;
+            int k=6;
             k = k % arr.length;
 
                 reverse(arr, 0, k-1);
