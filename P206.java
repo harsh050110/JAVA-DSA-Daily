@@ -10,7 +10,7 @@ public class P206 {
         }
     }
     public static void main(String[] args) {
-        int[]arr={10,20,30,40,50};
+        int[]arr={16,26,36,46,56};
         int k =2;
         int n = arr.length;
         k=k%n;
